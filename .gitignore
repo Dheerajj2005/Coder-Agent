@@ -1,2 +1,44 @@
 .env
 agent/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.pyre/
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs and runtime files
+*.log
+*.sqlite3
+*.db
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Generated files
+*.pyc
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
